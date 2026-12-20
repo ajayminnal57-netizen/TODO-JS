@@ -81,3 +81,14 @@ body {
 .cardlist:hover , .addsection:hover{
     transform: scale(1.1);
 }
+.cardlist {
+    list-style: none;
+}
+
+.removebtn {
+    cursor: pointer;
+}
+
+.addbtn {
+    cursor: pointer;
+}
